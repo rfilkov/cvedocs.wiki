@@ -1,1 +1,14 @@
-(to be added later)
+**Short Descriptions of the Demo Scenes**
+
+Here are short descriptions of the available demo scenes, along with the major components they utilize and demonstrate.
+
+Scene | Description | 
+---|---|
+AvatarDemo / AvatarDemo1 | The scene shows two avatars controlled by the user, from third person perspective. The scene utilizes the KinectManager-component to manage the sensor and data, AvatarController-components to control each of the two avatars, as well as SimpleGestureListener-component to demonstrate the gesture detection process.
+AvatarDemo / AvatarDemo2 | This scene utilizes the AvatarControllerClassic-component, to control the avatar’s upper body, as well as offset node to make the avatar motion relative to a game object. The scene utilizes the KinectManager-component to manage the sensor and data, and AvatarControllerClassic-component to control the upper body of the avatar.
+AvatarDemo / AvatarDemo3 | This demo shows how to instantiate and remove avatars in the scene, to match the users in front of the camera. It utilizes the KinectManager-component to manage the sensor and data, UserAvatarMatcher-component to instantiate and remove the avatars in the scene as the users come and go, as well as AvatarController-components to control each of the instantiated avatars.
+. | .
+BackgroundRemovalDemo / BackgroundRemovalDemo1 | This demo scene shows how to display the user silhouettes on a virtual background by utilizing the detected body indices. It utilizes the KinectManager-component to manage the sensor and data, BackgroundRemovalManager-component to render the user silhouettes, BackgroundRemovalByBodyIndex-component to filter the user silhouettes, according to the detected body indices, and PortraitBackground-component to manage different screen resolutions.
+BackgroundRemovalDemo / BackgroundRemovalDemo2 | This scene demonstrates how to display part of the virtual scene environment within the user's silhouette. It utilizes the KinectManager-component to manage the sensor and data, BackgroundRemovalManager-component to render user silhouettes, and PortraitBackground-component to manage different screen resolutions.
+BackgroundRemovalDemo / BackgroundRemovalDemo3 | This demo scene shows how to display the user silhouettes in 3D virtual environment, according to user's distance to the sensor. It utilizes the KinectManager-component to manage the sensor and data, BackgroundRemovalManager-component to render the user silhouettes, ForegroundToRenderer-component to render the user's silhouette on a game object, UserImageMover-component to move the user's image object according to user's distance to the sensor, ColorImageJointOverlayer-component to overlay user's joint with a virtual object, and PortraitBackground-component to manage different screen resolutions.
+. | .
