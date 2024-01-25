@@ -1,1 +1,1 @@
-Copyright (c) RF Solutions
+Copyright © RF Solutions. All rights reserved.
